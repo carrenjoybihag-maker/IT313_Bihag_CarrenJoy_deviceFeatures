@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Campus Connect Device Features",
+    "slug": "campus-connect-device-features",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Campus Connect uses your photo library so you can choose a profile picture.",
+          "cameraPermission": "Campus Connect uses the camera only when you choose to take a profile picture."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Campus Connect uses your location only when you tap Check In to confirm you are near an event."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#25205f",
+          "defaultChannel": "event-reminders"
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.ontario.campusconnectdevicefeatures"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
